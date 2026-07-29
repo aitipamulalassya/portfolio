@@ -38,7 +38,7 @@ const Hero = () => {
           <div className="flex gap-5 mt-8">
 
             <a
-              href="/Lassya_resume.pdf"
+             href={`${import.meta.env.BASE_URL}Lassya_resume.pdf`}
               download
               className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl font-semibold transition"
             >
@@ -89,11 +89,11 @@ const Hero = () => {
           transition={{ duration: 0.8 }}
           className="flex justify-center"
         >
-          <img
-            src="/profile.png"
-            alt="Lassya"
-            className="w-80 h-80 rounded-full object-cover border-4 border-blue-500 shadow-2xl"
-          />
+         <img
+  src={`${import.meta.env.BASE_URL}profile.png`}
+  alt="Lassya"
+  className="w-80 h-80 rounded-full object-cover border-4 border-blue-500 shadow-2xl"
+/>
         </motion.div>
 
       </div>
